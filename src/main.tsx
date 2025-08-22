@@ -5,7 +5,7 @@ import './index.css'
 import App from './App.tsx'
 
 // Set basename for GitHub Pages deployment
-const basename = import.meta.env.DEV ? '/' : '/alpha-class/'
+const basename = '/alpha-class/'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
